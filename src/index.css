@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+
+/* Custom base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased;
+  }
+  
+  /* Light theme */
+  :root, .light {
+    --color-bg: 255, 255, 255;
+    --color-text: 17, 24, 39;
+  }
+  
+  /* Dark theme */
+  .dark {
+    --color-bg: 17, 24, 39;
+    --color-text: 249, 250, 251;
+  }
+}
+
+/* Custom utilities */
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+  }
+}
